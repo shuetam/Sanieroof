@@ -1,0 +1,43 @@
+{
+  "name": "livesearch",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "axios": "^0.16.2",
+    "random-float": "^1.0.0",
+    "random-int": "^1.0.0",
+    "react": "^16.13.1",
+    "react-cookie": "^4.0.1",
+    "react-copy-to-clipboard": "^5.0.2",
+    "react-dom": "^16.9.0",
+    "react-editable-label": "^1.0.1",
+    "react-facebook-login": "^4.1.1",
+    "react-full-screen": "^0.2.4",
+    "react-google-login": "^5.0.5",
+    "react-google-recaptcha": "^2.1.0",
+    "react-https-redirect": "^1.1.0",
+    "react-inline-editing": "^1.0.10",
+    "react-input-number": "^5.0.19",
+    "react-input-range": "^1.3.0",
+    "react-instagram-embed": "^1.5.0",
+    "react-player": "^2.5.0",
+    "react-redux": "^7.1.0",
+    "react-router": "^4.2.0",
+    "react-router-dom": "^4.2.2",
+    "react-scripts": "^1.0.13",
+    "react-scroll-wheel-handler": "^1.0.9",
+    "react-spotify-player": "^1.0.4",
+    "react-youtube": "^7.8.0",
+    "redux": "^4.0.4",
+    "redux-thunk": "^2.3.0",
+    "three": "^0.124.0",
+    "to-px": "^1.1.0",
+    "url-search-params-polyfill": "^8.1.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  }
+}
